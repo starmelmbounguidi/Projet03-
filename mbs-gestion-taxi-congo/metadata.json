@@ -1,0 +1,9 @@
+
+{
+  "name": "MBS GESTION TAXI CONGO",
+  "description": "Plateforme complète de gestion de flotte de taxis, chauffeurs, finances et maintenance avec alertes vocales intelligentes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
